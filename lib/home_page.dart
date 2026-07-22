@@ -81,7 +81,7 @@ class _HomePageState extends State<HomePage> {
               campo(controller: identificacion, etiqueta: "Identificación"),
               campo(controller: nombres, etiqueta: "Nombres"),
               campo(controller: apellidos, etiqueta: "Apellidos"),
-              campo(controller: direccion, etiqueta: "Dirección"),
+              campo(controller: direccion, etiqueta: "Dirección   "),
               campo(
                 controller: telefono,
                 etiqueta: "Teléfono",
